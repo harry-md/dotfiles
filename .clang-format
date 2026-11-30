@@ -1,49 +1,96 @@
 ---
-Language: Cpp
 BasedOnStyle: LLVM
 
-# ------------------------------------------------------------------------------
-# Indentation & Alignment
-# ------------------------------------------------------------------------------
+# Indentation
 IndentWidth: 4
 TabWidth: 4
-UseTab: Never # Avoid tab/space mismatches across MCU vendor IDEs
-ColumnLimit: 100 # Keeps register manipulation readable without excessive wrapping
+ContinuationIndentWidth: 4
+UseTab: Never
+ColumnLimit: 120
 
-# Updated: Use 'Consecutive' instead of 'true'
-AlignConsecutiveAssignments: Consecutive
-AlignConsecutiveDeclarations: Consecutive
-AlignConsecutiveMacros: Consecutive
-AlignConsecutiveBitFields: Consecutive
-
-# Keep pointers attached to the variable name (e.g., uint8_t *buffer)
-PointerAlignment: Right
-
-# ------------------------------------------------------------------------------
-# Bracing & Structuring
-# ------------------------------------------------------------------------------
+# Braces
 BreakBeforeBraces: Custom
 BraceWrapping:
-  AfterFunction: true # Helps identify ISRs and functions cleanly
+  AfterFunction: true
   AfterStruct: false
   AfterEnum: false
   AfterUnion: false
   AfterControlStatement: Never
   BeforeElse: false
+  BeforeWhile: false
+  IndentBraces: false
 
-# Clean array/struct initialization (e.g., DMA or GPIO initialization structs)
-AlignArrayOfStructures: Right
-Cpp11BracedListStyle: true
+# Alignment
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+AlignConsecutiveMacros: Consecutive
+AlignConsecutiveBitFields: Consecutive
+AlignArrayOfStructures: None
+AlignEscapedNewlines: Left
 
-# ------------------------------------------------------------------------------
-# Safety & Readability
-# ------------------------------------------------------------------------------
+# Pointers
+PointerAlignment: Right
+DerivePointerAlignment: false
+
+# Control statements
+IndentCaseLabels: true
 AllowShortBlocksOnASingleLine: Never
-AllowShortIfStatementsOnASingleLine: Never # Prevent accidental 'if (err) return;' hidden single-liners
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
 AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
 
-# Keep comments readable
-CommentPragmas: '^NOLINT'
-AlignTrailingComments: true
+# Initializer lists
+Cpp11BracedListStyle: Block
+BracedInitializerIndentWidth: 4
 
+# Function arguments and parameters
+AlignAfterOpenBracket: false
+BreakAfterOpenBracketFunction: true
+BreakBeforeCloseBracketFunction: true
+
+PackArguments:
+  BinPack: UseBreakAfter
+  BreakAfter: 3
+
+PackParameters:
+  BinPack: OnePerLine
+
+AllowAllArgumentsOnNextLine: false
+AllowAllParametersOfDeclarationOnNextLine: false
+
+# Spacing
+SpaceBeforeParens: ControlStatements
+SpaceAfterCStyleCast: false
+BitFieldColonSpacing: Both
+
+# Comments
+CommentPragmas: '^ *(NOLINT|IWYU pragma:)'
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 0
+SpacesBeforeTrailingComments: 1
+
+# Preprocessor
+IndentPPDirectives: None
+
+# Includes
+SortIncludes:
+  Enabled: false
+IncludeBlocks: Preserve
+
+# Whitespace and line endings
+MaxEmptyLinesToKeep: 1
+
+KeepEmptyLines:
+  AtStartOfBlock: false
+  AtStartOfFile: false
+  AtEndOfFile: false
+
+InsertNewlineAtEOF: true
+LineEnding: LF
+
+# Avoid automatic structural code changes
+InsertBraces: false
 ...

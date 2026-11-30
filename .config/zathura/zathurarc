@@ -1,4 +1,4 @@
-set recolor   
+# set recolor   
 # set recolor-lightcolor \#222222
 # set default-bg \#222230
 set recolor-lightcolor \#282828
@@ -8,7 +8,8 @@ set recolor-keephue
 
 set selection-notification false
 set adjust-open width
-set selection-clipboard clipboard
+set selection-clipboard primary
+map <C-c> exec "sh -c 'wl-paste --primary --no-newline | wl-copy'"
 
 map = zoom in
 map - zoom out

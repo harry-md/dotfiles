@@ -11,10 +11,10 @@ ssh_only = false
 format = '@$hostname\] '
 
 [character]
-success_symbol = "[>](bold green)"
-error_symbol = "[>](bold red)"
-# success_symbol = '[➜](bold green)'
-# error_symbol = '[➜](bold red)'
+# success_symbol = "[>](bold green)"
+# error_symbol = "[>](bold red)"
+success_symbol = '[➜](bold green)'
+error_symbol = '[➜](bold red)'
 # success_symbol = "[\\$](bold #6e94b2)"
 # error_symbol = "[\\$](bold red)"
 

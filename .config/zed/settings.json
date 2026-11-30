@@ -1,20 +1,5 @@
 {
   "proxy": "",
-  "agent": {
-    "default_model": {
-      "provider": "openai-subscribed",
-      "model": "gpt-6.1-sol",
-      "enable_thinking": true,
-      "effort": "low"
-    },
-    "default_profile": "ask",
-    "threads_sidebar": {
-      "default_width": 300.0,
-      "position": "left"
-    },
-    "favorite_models": [],
-    "model_parameters": []
-  },
   "cli_default_open_behavior": "existing_window",
   "disable_ai": true,
   "mouse_wheel_zoom": true,
@@ -42,7 +27,7 @@
   "buffer_font_fallbacks": ["JetBrainsMono Nerd Font"],
   "buffer_font_size": 18.0,
   "buffer_line_height": {
-    "custom": 1.4
+    "custom": 1.6
   },
   "line_ending": "prefer_lf",
   "hard_tabs": false,
@@ -353,9 +338,8 @@
     }
   },
   "markdown_preview": {
-    "font_family": "Noto Serif",
-    "heading_font_weight": 800,
-    "font_size": 18,
+    "font_family": "Claude Sans SS01 SS02 Text",
+    "font_size": 19,
     "max_width": 1200
   },
   "vim": {

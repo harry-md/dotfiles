@@ -56,7 +56,7 @@ spawn-at-startup "fcitx5" "-d"
 spawn-at-startup "xhost" "+SI:localuser:root"
 spawn-at-startup "gsettings" "set" "org.gnome.desktop.interface" "color-scheme" "prefer-dark"
 spawn-at-startup "gsettings" "set" "org.gnome.desktop.interface" "gtk-theme" "adw-gtk3-dark"
-// spawn-at-startup "vicinae" "server"
+spawn-at-startup "vicinae" "server"
 // spawn-at-startup "zlaunch"
 
 // =================================================================
@@ -84,7 +84,7 @@ input {
     mouse {
         accel-speed -0.2
         accel-profile "flat"
-        scroll-factor 1.75
+        scroll-factor 1.8
     }
     tablet {
         map-to-focused-output
@@ -141,68 +141,56 @@ overview {
 }
 
 window-rule {
-    geometry-corner-radius 16
+    geometry-corner-radius 14
     clip-to-geometry true
     draw-border-with-background false
 }
 
 animations {
-    off
+    on
 
     workspace-switch {
-        // spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
-        duration-ms 150
-        curve "ease-out-expo"
+        off
     }
 
     window-open {
-        duration-ms 150
-        curve "ease-out-expo"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 
     window-close {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
     
     horizontal-view-movement {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 
     window-movement {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
     
     window-resize {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 
     config-notification-open-close {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
     
     exit-confirmation-open-close {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 
     screenshot-ui-open {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 
     overview-open-close {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 
     recent-windows-close {
-        duration-ms 150
-        curve "ease-out-cubic"
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
     }
 }
 
@@ -281,13 +269,13 @@ binds {
     Mod+V { toggle-window-floating; }
     Mod+Shift+F { maximize-window-to-edges; }
     Alt+Space { spawn "tofi-drun" "--drun-launch=true"; }
+    // Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
     // Mod+Space { spawn-sh "zlaunch toggle"; }
-    Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
     // Mod+Space { spawn-sh "$HOME/.local/bin/rofi-launcher" }
-    // Mod+Space repeat=false { spawn "vicinae" "toggle"; }
+    Mod+Space repeat=false { spawn "vicinae" "toggle"; }
     Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
     // Mod+Space { spawn "wofi" "--show" "drun"; }
-    Mod+P { spawn "shmooz" "--zoom-in" "75%"; }
+    Mod+P { spawn "shmooz" "--zoom-in" "75%" "--invert-scroll"; }
     Mod+Shift+P { spawn "nirius" "toggle-follow-mode"; }
     // Mod+C { spawn "alacritty" "--class" "clipse" "-e" "clipse"; }
     Mod+C { spawn "bash" "-c" "cliphist list | fuzzel --dmenu | cliphist decode | wl-copy"; }
