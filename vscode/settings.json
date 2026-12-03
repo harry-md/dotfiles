@@ -1,7 +1,7 @@
 {
   "window.autoDetectColorScheme": true,
   "editor.fontSize": 18,
-  "editor.fontFamily": "Berkeley Mono",
+  "editor.fontFamily": "JetBrainsMono NF",
   "editor.fontLigatures": true,
   "terminal.integrated.fontSize": 15,
   "[python]": {
@@ -22,17 +22,23 @@
   "[markdown]": {
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
+  "[c]": {
+    "editor.defaultFormatter": "xaver.clang-format"
+  },
+  "[cpp]": {
+    "editor.defaultFormatter": "xaver.clang-format"
+  },
+  "html.format.wrapLineLength": 120,
+  "html.format.indentInnerHtml": true,
+  "html.format.preserveNewLines": true,
   "python.languageServer": "None",
-  "cursorpyright.analysis.typeCheckingMode": "off",
-  "cursorpyright.disableLanguageServices": false,
-  "cursorpyright.analysis.extraPaths": ["${workspaceFolder}/.editor"],
   "notebook.defaultFormatter": "charliermarsh.ruff",
   "notebook.formatOnSave.enabled": true,
   "notebook.markup.fontSize": 16,
   "notebook.output.fontSize": 14,
   "chat.fontSize": 18,
-  "chat.editor.fontSize": 15,
-  "chat.fontFamily": "Inter",
+  "chat.editor.fontSize": 18,
+  "chat.fontFamily": "Claude Sans SS01 SS02 Text",
   "git.openRepositoryInParentFolders": "never",
   "editor.formatOnSave": true,
   "breadcrumbs.enabled": false,
@@ -47,7 +53,6 @@
   "vim.useCtrlKeys": true,
   "vim.vimrc.enable": true,
   "vim.vimrc.path": "~/.config/.vimrc",
-  "markdown.preview.fontFamily": "SF Pro Display",
   "vim.normalModeKeyBindingsNonRecursive": [
     {
       "before": ["f", "f"],
@@ -63,6 +68,31 @@
   "editor.rulers": [120],
   "editor.wordWrapColumn": 120,
   "explorer.confirmDelete": false,
+  "workbench.experimental.modernUI": true,
+  "workbench.activityBar.location": "top",
+  "chat.disableAIFeatures": false,
+  "chat.viewSessions.orientation": "stacked",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "c": false
+  },
+  "workbench.startupEditor": "none",
+  "window.enableMenuBarMnemonics": false,
+  "workbench.settings.editor": "json",
+  "workbench.iconTheme": "pierre-icons",
+  "idf.hasWalkthroughBeenShown": true,
+  "idf.eimExecutableArgs": ["gui", "--idf-features ide"],
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "workbench.preferredDarkColorTheme": "Vague",
+  "markdown.preview.fontFamily": "Claude Sans SS01 SS02 Text",
+  "markdown.preview.lineHeight": 1.5,
   "markdown.preview.fontSize": 20,
-  "markdown-preview-enhanced.previewTheme": "vscode.css"
+  "clangd.path": "/home/harry/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=/home/harry/.espressif/tools/**/bin/*-elf-gcc,/home/harry/.espressif/tools/**/bin/*-elf-g++"
+  ]
 }

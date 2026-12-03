@@ -84,7 +84,7 @@ input {
     mouse {
         accel-speed -0.2
         accel-profile "flat"
-        scroll-factor 1.8
+        scroll-factor 1.5
     }
     tablet {
         map-to-focused-output

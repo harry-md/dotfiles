@@ -3,7 +3,15 @@ return {
   opts = {
     servers = {
       clang_format = { mason = false },
-      clangd = { mason = false },
+      clangd = {
+        mason = false,
+        cmd = {
+          "clangd",
+          "--query-driver="
+            .. (vim.env.IDF_TOOLS_PATH or vim.fn.expand("~/.espressif"))
+            .. "/tools/xtensa-esp-elf/*/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc",
+        },
+      },
       lemminx = { mason = false },
       vtsls = { mason = false },
       jdtls = { mason = false },
