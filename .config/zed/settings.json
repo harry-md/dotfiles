@@ -37,7 +37,7 @@
       "type": "registry"
     }
   },
-  "icon_theme": "JetBrains New UI Icons (Dark)",
+  "icon_theme": "Zed (Default)",
   "base_keymap": "VSCode",
   "project_panel": {
     "dock": "left"

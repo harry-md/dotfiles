@@ -141,7 +141,7 @@ overview {
 }
 
 window-rule {
-    geometry-corner-radius 14
+    geometry-corner-radius 24
     clip-to-geometry true
     draw-border-with-background false
 }
