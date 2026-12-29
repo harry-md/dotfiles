@@ -9,7 +9,7 @@ application/rdf+xml=helium.desktop
 application/rss+xml=helium.desktop
 application/xml=helium.desktop
 text/xml=helium.desktop
-application/pdf=org.pwmt.zathura-pdf-mupdf.desktop
+application/pdf=anomaly.darkline.desktop
 application/sql=io.dbeaver.DBeaver.desktop
 x-scheme-handler/jetbrains=jetbrainsd.desktop
 x-scheme-handler/ipfs=
@@ -40,6 +40,8 @@ x-scheme-handler/proton-inbox=proton-mail.desktop
 x-scheme-handler/mailspring=Mailspring.desktop
 x-scheme-handler/opencode=ai.opencode.desktop.desktop
 application/x-xopp=com.github.xournalpp.xournalpp.desktop
+x-scheme-handler/mechvibes=mechvibes-url-handler.desktop
+application/x-mechvibes-theme=mechvibes-url-handler.desktop
 
 [Added Associations]
 application/epub+zip=com.github.johnfactotum.Foliate.desktop;

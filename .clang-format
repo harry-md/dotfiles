@@ -3,6 +3,7 @@ BasedOnStyle: Google
 
 # Indentation
 IndentWidth: 4
+AccessModifierOffset: -4
 TabWidth: 4
 ContinuationIndentWidth: 4
 UseTab: Never
@@ -11,7 +12,7 @@ ColumnLimit: 100
 # Braces
 BreakBeforeBraces: Custom
 BraceWrapping:
-  AfterFunction: false
+  AfterFunction: true
   AfterStruct: false
   AfterEnum: false
   AfterUnion: false

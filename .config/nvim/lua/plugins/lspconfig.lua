@@ -2,7 +2,6 @@ return {
   "neovim/nvim-lspconfig",
   opts = {
     servers = {
-      clang_format = { mason = false },
       clangd = {
         mason = false,
         cmd = {

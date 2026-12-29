@@ -30,6 +30,9 @@ return {
       lsp_format = "never",
     },
     formatters = {
+      ruff_fix = {
+        append_args = { "--unfixable=F401" },
+      },
       ["oxfmt"] = {
         command = "oxfmt",
         args = {

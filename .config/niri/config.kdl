@@ -56,7 +56,8 @@ spawn-at-startup "fcitx5" "-d"
 spawn-at-startup "xhost" "+SI:localuser:root"
 spawn-at-startup "gsettings" "set" "org.gnome.desktop.interface" "color-scheme" "prefer-dark"
 spawn-at-startup "gsettings" "set" "org.gnome.desktop.interface" "gtk-theme" "adw-gtk3-dark"
-spawn-at-startup "vicinae" "server"
+spawn-at-startup "/home/harry/.local/bin/switchblade" "--background"
+// spawn-at-startup "env" "QT_PLUGIN_PATH=/home/harry/.config/vicinae/wordkeys" "QT_QPA_GENERIC_PLUGINS=vicinaewordkeys" "vicinae" "server"
 // spawn-at-startup "zlaunch"
 
 // =================================================================
@@ -84,7 +85,7 @@ input {
     mouse {
         accel-speed -0.2
         accel-profile "flat"
-        scroll-factor 1.5
+        scroll-factor 1.8
     }
     tablet {
         map-to-focused-output
@@ -108,7 +109,9 @@ layout {
         width 1
         // active-gradient from="#ffffff30" to="#ffffff08" angle=180
         // inactive-gradient from="#ffffff10" to="#ffffff02" angle=180
-        active-color "#ffffff18"
+        // active-color "#ffffff18"
+        // inactive-color "#ffffff02"
+        active-color "#FFAAF5FF"
         inactive-color "#ffffff02"
     }
 
@@ -125,7 +128,7 @@ layout {
 }
 
 cursor {
-    xcursor-theme "Yaru-Black"
+    xcursor-theme "Adwaita"
     xcursor-size 24
 }
 
@@ -141,7 +144,7 @@ overview {
 }
 
 window-rule {
-    geometry-corner-radius 24
+    geometry-corner-radius 0
     clip-to-geometry true
     draw-border-with-background false
 }
@@ -272,7 +275,8 @@ binds {
     // Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
     // Mod+Space { spawn-sh "zlaunch toggle"; }
     // Mod+Space { spawn-sh "$HOME/.local/bin/rofi-launcher" }
-    Mod+Space repeat=false { spawn "vicinae" "toggle"; }
+    // Mod+Space repeat=false { spawn "vicinae" "toggle"; }
+    Mod+Space { spawn "switchblade"; }
     Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
     // Mod+Space { spawn "wofi" "--show" "drun"; }
     Mod+P { spawn "shmooz" "--zoom-in" "75%" "--invert-scroll"; }

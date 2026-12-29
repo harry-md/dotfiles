@@ -172,6 +172,12 @@ return {
     },
     picker = {
       exclude = {
+        "**/bin",
+        "**/obj",
+        "*.bin",
+        "*.elf",
+        "*.o",
+        "*.a",
         "*.class",
         "*.jar",
         "*.out",

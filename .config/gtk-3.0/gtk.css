@@ -1,14 +1,3 @@
-project ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-  i Biome found the configuration file /home/harry/.config/biome/biome.json outside of the current working directory /home/harry. If the configuration enables the scanner, Biome might scan the whole file system. This behaviour will be fixed in the next major version.
-  
-
-project ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-━
-
-i Biome found the configuration file /home/harry/.config/biome/biome.json outside of the current working directory /home/harry. If the configuration enables the scanner, Biome might scan the whole file system. This behaviour will be fixed in the next major version.
-  
-
 /*
 * GTK Colors
 * Generated with Matugen
@@ -60,3 +49,16 @@ a color between surface and surface container so I think just giving this surfac
 @import "colors.css";
 
 @import url("noctalia.css");
+
+/* Sharp 0px window & headerbar corners */
+window,
+window.csd,
+window.csd decoration,
+window.ssd decoration,
+dialog,
+messagedialog,
+headerbar,
+.titlebar,
+.titlebar:not(headerbar) {
+  border-radius: 0px;
+}

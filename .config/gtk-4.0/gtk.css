@@ -2,3 +2,12 @@
 @import url('libadwaita-tweaks.css');
 
 @import url("noctalia.css");
+
+/* Sharp 0px window & headerbar corners */
+window,
+window.csd,
+window.dialog,
+headerbar,
+.titlebar {
+  border-radius: 0px;
+}

@@ -60,6 +60,9 @@ opt.conceallevel = 0
 vim.api.nvim_create_autocmd("ColorScheme", {
   pattern = "*",
   callback = function()
+    if vim.g.colors_name == "vesper" then
+      return
+    end
     vim.api.nvim_set_hl(0, "LspReferenceRead", { bg = "#333333" })
     vim.api.nvim_set_hl(0, "LspReferenceWrite", { bg = "#333333" })
     vim.api.nvim_set_hl(0, "LspReferenceText", { bg = "#333333" })

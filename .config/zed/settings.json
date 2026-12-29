@@ -1,7 +1,7 @@
 {
   "proxy": "",
   "cli_default_open_behavior": "existing_window",
-  "disable_ai": true,
+  "disable_ai": false,
   "mouse_wheel_zoom": true,
   "telemetry": {
     "diagnostics": true,
@@ -9,8 +9,8 @@
     "anthropic_retention": false
   },
   "terminal": {
-    "font_family": "JetBrainsMono Nerd Font",
-    "font_size": 16.0
+    "font_weight": 350,
+    "font_size": 17.0
   },
   "status_bar": {
     "experimental.show": false
@@ -20,12 +20,12 @@
     "line_numbers": true
   },
   "minimap": {
-    "show": "always",
+    "show": "never",
     "max_width_columns": 60
   },
   "cursor_blink": false,
-  "buffer_font_family": "JetBrainsMono Nerd Font",
-  "buffer_font_weight": 300,
+  "buffer_font_family": "Anthropic Mono Web",
+  "buffer_font_weight": 350,
   "buffer_font_fallbacks": ["JetBrainsMono Nerd Font"],
   "buffer_font_size": 18.0,
   "buffer_line_height": {
@@ -35,6 +35,12 @@
   "hard_tabs": false,
   "tab_size": 2,
   "agent_servers": {
+    "github-copilot-cli": {
+      "default_config_options": {
+        "mode": "https://agentclientprotocol.com/protocol/session-modes#agent"
+      },
+      "type": "registry"
+    },
     "codex-acp": {
       "type": "registry"
     }
@@ -42,7 +48,9 @@
   "icon_theme": "Zed (Default)",
   "base_keymap": "VSCode",
   "project_panel": {
-    "dock": "left"
+    "dock": "left",
+    "hide_gitignore": false,
+    "hide_hidden": false
   },
   "outline_panel": {
     "dock": "left"
@@ -54,14 +62,15 @@
     "dock": "left"
   },
   "vim_mode": true,
-  "ui_font_size": 15,
-  "ui_font_family": "Claude Sans SS01 SS02 Text",
+  "ui_font_size": 14,
+  "ui_font_family": "Inter",
   "enable_language_server": true,
-  "theme": "Rich Vesper",
+  "theme": "Vesper",
   "format_on_save": "on",
-  "colorize_brackets": true,
+  "colorize_brackets": false,
   "languages": {
     "C": {
+      "tab_size": 4,
       "language_servers": ["clangd"],
       "format_on_save": "on",
       "formatter": {
@@ -72,6 +81,7 @@
       }
     },
     "C++": {
+      "tab_size": 4,
       "language_servers": ["clangd"],
       "format_on_save": "on",
       "formatter": {
@@ -153,7 +163,7 @@
       "language_servers": ["...", "oxfmt"]
     },
     "Markdown": {
-      "soft_wrap": "none",
+      "soft_wrap": null,
       "prettier": {
         "allowed": false
       },
@@ -370,7 +380,7 @@
     }
   },
   "markdown_preview": {
-    "font_family": "Claude Sans SS01 SS02 Text",
+    "font_family": "Claude Sans Text",
     "font_size": 19,
     "max_width": 1200
   },
@@ -396,6 +406,42 @@
           "font_style": "italic"
         }
       }
+    },
+    "Zedokai Darker (Filter Spectrum)": {
+      "syntax": {
+        "comment": {
+          "font_style": "italic"
+        },
+        "type": {
+          "font_style": "italic"
+        }
+      }
+    },
+    "Melange Dark": {
+      "syntax": {
+        "comment": {
+          "font_style": "italic"
+        },
+        "type": {
+          "font_style": "italic"
+        }
+      }
     }
-  }
+  },
+  "tabs": {
+    "show_close_button": "hidden"
+  },
+  "relative_line_numbers": "enabled",
+  "file_scan_exclusions": ["...", "**/bin", "**/obj", "**/cmake-build-*"],
+  "sticky_scroll": {
+    "enabled": true
+  },
+  "diff_view_style": "split",
+  "edit_predictions": {
+    "provider": "none"
+  },
+  "agent": {
+    "dock": "right"
+  },
+  "semantic_tokens": "combined"
 }

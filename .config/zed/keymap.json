@@ -162,5 +162,11 @@
     "bindings": {
       "ctrl-enter": "editor::AcceptEditPrediction"
     }
+  },
+  {
+    "context": "BufferSearchBar",
+    "bindings": {
+      "alt-w": "editor::DeleteToPreviousWordStart"
+    }
   }
 ]

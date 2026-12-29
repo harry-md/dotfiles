@@ -1,5 +1,8 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
+SETUVAR --export CC:clang
+SETUVAR --export COLAB_QWEN_API_KEY:E2qQ2M9D2KJq_ay07olV2\x2dh8zQVeF\x2d6vRjt24CSPgiE
+SETUVAR --export CXX:clang\x2b\x2b
 SETUVAR __done_min_cmd_duration:10000
 SETUVAR __done_notification_urgency_level:low
 SETUVAR __fish_initialized:4300
@@ -7,7 +10,7 @@ SETUVAR _fisher_patrickf1_2F_fzf_2E_fish_files:\x7e/\x2econfig/fish/functions/_f
 SETUVAR _fisher_plugins:reitzig/sdkman\x2dfor\x2dfish\x1epatrickf1/fzf\x2efish
 SETUVAR _fisher_reitzig_2F_sdkman_2D_for_2D_fish_files:\x7e/\x2econfig/fish/functions/sdk\x2efish\x1e\x7e/\x2econfig/fish/conf\x2ed/sdk\x2efish\x1e\x7e/\x2econfig/fish/completions/sdk\x2efish
 SETUVAR _fisher_upgraded_to_4_4:\x1d
-SETUVAR fish_user_paths:/home/harry/\x2eopencode/bin\x1e/home/harry/\x2ecargo/bin\x1e/home/harry/\x2ebun/bin\x1e/home/harry/Android/Sdk/platform\x2dtools\x1e/home/harry/Android/Sdk/emulator\x1e/home/harry/\x2elocal/bin
+SETUVAR fish_user_paths:/home/harry/\x2ecargo/bin\x1e/home/harry/\x2ebun/bin\x1e/home/harry/Android/Sdk/platform\x2dtools\x1e/home/harry/Android/Sdk/emulator\x1e/home/harry/\x2elocal/bin\x1e/home/harry/\x2elocal/share/pnpm/bin
 SETUVAR pure_begin_prompt_with_current_directory:true
 SETUVAR pure_check_for_new_release:false
 SETUVAR pure_color_at_sign:pure_color_mute
