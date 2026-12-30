@@ -1,0 +1,137 @@
+[
+  {
+    "key": "alt+y",
+    "command": "acceptSelectedSuggestion",
+    "when": "editorTextFocus && suggestWidgetVisible",
+  },
+  {
+    "key": "alt+n",
+    "command": "selectNextSuggestion",
+    "when": "editorTextFocus && suggestWidgetVisible",
+  },
+  {
+    "key": "alt+p",
+    "command": "selectPrevSuggestion",
+    "when": "editorTextFocus && suggestWidgetVisible",
+  },
+  {
+    "key": "alt+n",
+    "command": "workbench.action.quickOpenSelectNext",
+    "when": "inQuickOpen",
+  },
+  {
+    "key": "alt+p",
+    "command": "workbench.action.quickOpenSelectPrevious",
+    "when": "inQuickOpen",
+  },
+  {
+    "key": "alt+y",
+    "command": "workbench.action.acceptSelectedQuickOpenItem",
+    "when": "inQuickOpen",
+  },
+  {
+    "key": "ctrl+p",
+    "command": "workbench.action.quickOpen",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Normal'",
+  },
+  {
+    "key": "alt+w",
+    "command": "deleteWordLeft",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Insert'",
+  },
+  {
+    "key": "alt+s",
+    "command": "runCommands",
+    "args": {
+      "commands": ["workbench.action.files.save", "extension.vim_escape"],
+    },
+    "when": "editorTextFocus && vim.active",
+  },
+  {
+    "key": "ctrl+s",
+    "command": "runCommands",
+    "args": {
+      "commands": ["workbench.action.files.save", "extension.vim_escape"],
+    },
+    "when": "editorTextFocus && vim.active",
+  },
+  {
+    "key": "alt+k",
+    "command": "editor.action.moveLinesUpAction",
+    "when": "editorTextFocus && vim.active && (vim.mode == 'Normal' || vim.mode == 'Visual' || vim.mode == 'VisualLine')",
+  },
+  {
+    "key": "alt+j",
+    "command": "editor.action.moveLinesDownAction",
+    "when": "editorTextFocus && vim.active && (vim.mode == 'Normal' || vim.mode == 'Visual' || vim.mode == 'VisualLine')",
+  },
+  {
+    "key": "alt+q",
+    "command": "editor.action.triggerSuggest",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Insert'",
+  },
+  {
+    "key": "alt+u",
+    "command": "vim.remap",
+    "args": {
+      "after": ["<C-u>"],
+    },
+    "when": "editorTextFocus && vim.active && (vim.mode == 'Normal' || vim.mode == 'Visual' || vim.mode == 'VisualLine')",
+  },
+  {
+    "key": "alt+d",
+    "command": "vim.remap",
+    "args": {
+      "after": ["<C-d>"],
+    },
+    "when": "editorTextFocus && vim.active && (vim.mode == 'Normal' || vim.mode == 'Visual' || vim.mode == 'VisualLine')",
+  },
+  {
+    "key": "f f",
+    "command": "workbench.action.quickOpen",
+    "when": "!editorTextFocus && !inputFocus",
+  },
+  {
+    "key": "f g",
+    "command": "workbench.action.findInFiles",
+    "when": "!editorTextFocus && !inputFocus",
+  },
+  {
+    "key": "ctrl+k v",
+    "command": "-markdown.showPreviewToSide",
+    "when": "!notebookEditorFocused && editorLangId == 'markdown'",
+  },
+  {
+    "key": "alt+delete",
+    "command": "-notebook.cell.clearOutputs",
+    "when": "notebookCellEditable && notebookCellHasOutputs && notebookEditable && notebookEditorFocused && !inputFocus",
+  },
+  {
+    "key": "alt+enter",
+    "command": "-notebook.cell.executeAndInsertBelow",
+    "when": "notebookCellListFocused && notebookCellType == 'markup' || notebookCellListFocused && notebookMissingKernelExtension && !notebookCellExecuting && notebookCellType == 'code' || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelCount > 0 || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelSourceCount > 0",
+  },
+  {
+    "key": "alt+meta+j",
+    "command": "-notebook.cell.joinBelow",
+    "when": "notebookEditorFocused",
+  },
+  {
+    "key": "alt+down",
+    "command": "-notebook.cell.moveDown",
+    "when": "notebookEditorFocused && !inputFocus",
+  },
+  {
+    "key": "alt+up",
+    "command": "-notebook.cell.moveUp",
+    "when": "notebookEditorFocused && !inputFocus",
+  },
+  {
+    "key": "ctrl+shift+v",
+    "command": "vim.remap",
+    "args": {
+      "after": ["<C-v>"],
+    },
+    "when": "editorTextFocus && vim.active && vim.mode == 'CommandlineInProgress' && !inDebugRepl",
+  },
+]

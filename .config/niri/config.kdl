@@ -103,7 +103,7 @@ input {
     mouse {
         accel-speed -0.2
         accel-profile "flat"
-        scroll-factor 1.8
+        scroll-factor 1.5
     }
     tablet {
         map-to-focused-output
@@ -290,12 +290,12 @@ binds {
     Mod+E { spawn "luciole"; }
     Mod+V { toggle-window-floating; }
     Mod+Shift+F { maximize-window-to-edges; }
-    Alt+Space { spawn "tofi-drun" "--drun-launch=true"; }
+    Mod+Space { spawn "tofi-drun" "--drun-launch=true"; }
     // Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
     // Mod+Space { spawn-sh "zlaunch toggle"; }
     // Mod+Space { spawn-sh "$HOME/.local/bin/rofi-launcher" }
     // Mod+Space repeat=false { spawn "vicinae" "toggle"; }
-    Mod+Space { spawn "switchblade"; }
+    Alt+Space { spawn "switchblade"; }
     Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
     // Mod+Space { spawn "wofi" "--show" "drun"; }
     Mod+P { spawn "shmooz" "--zoom-in" "75%" "--invert-scroll"; }

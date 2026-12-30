@@ -126,6 +126,14 @@
     }
   },
   {
+    "context": "Picker",
+    "bindings": {
+      "alt-n": "menu::SelectNext",
+      "alt-p": "menu::SelectPrevious",
+      "alt-y": "menu::Confirm"
+    }
+  },
+  {
     "context": "Picker > Editor",
     "bindings": {
       "alt-w": [

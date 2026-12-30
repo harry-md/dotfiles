@@ -1,32 +1,32 @@
 {
   "window.autoDetectColorScheme": true,
-  "editor.fontSize": 18,
-  "editor.fontFamily": "JetBrainsMono NF",
+  "editor.fontSize": 17,
+  "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
   "editor.fontLigatures": true,
-  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.fontSize": 18,
   "[python]": {
-    "editor.defaultFormatter": "charliermarsh.ruff"
+    "editor.defaultFormatter": "charliermarsh.ruff",
   },
   "[json]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode"
+    "editor.defaultFormatter": "oxc.oxc-vscode",
   },
   "[jsonc]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode"
+    "editor.defaultFormatter": "oxc.oxc-vscode",
   },
   "[javascript]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode"
+    "editor.defaultFormatter": "oxc.oxc-vscode",
   },
   "[typescript]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode"
+    "editor.defaultFormatter": "oxc.oxc-vscode",
   },
   "[markdown]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode"
+    "editor.defaultFormatter": "oxc.oxc-vscode",
   },
   "[c]": {
-    "editor.defaultFormatter": "xaver.clang-format"
+    "editor.defaultFormatter": "xaver.clang-format",
   },
   "[cpp]": {
-    "editor.defaultFormatter": "xaver.clang-format"
+    "editor.defaultFormatter": "xaver.clang-format",
   },
   "html.format.wrapLineLength": 120,
   "html.format.indentInnerHtml": true,
@@ -56,28 +56,27 @@
   "vim.normalModeKeyBindingsNonRecursive": [
     {
       "before": ["f", "f"],
-      "commands": ["workbench.action.quickOpen"]
+      "commands": ["workbench.action.quickOpen"],
     },
     {
       "before": ["f", "g"],
-      "commands": ["workbench.action.findInFiles"]
-    }
+      "commands": ["workbench.action.findInFiles"],
+    },
   ],
   "editor.wordWrap": "wordWrapColumn",
-  "editor.minimap.maxColumn": 120,
-  "editor.rulers": [120],
-  "editor.wordWrapColumn": 120,
+  "editor.minimap.maxColumn": 80,
+  "editor.rulers": [100],
+  "editor.wordWrapColumn": 100,
   "explorer.confirmDelete": false,
   "workbench.experimental.modernUI": true,
   "workbench.activityBar.location": "top",
-  "chat.disableAIFeatures": false,
   "chat.viewSessions.orientation": "stacked",
   "github.copilot.enable": {
     "*": false,
     "plaintext": false,
     "markdown": false,
     "scminput": false,
-    "c": false
+    "c": false,
   },
   "workbench.startupEditor": "none",
   "window.enableMenuBarMnemonics": false,
@@ -86,13 +85,24 @@
   "idf.hasWalkthroughBeenShown": true,
   "idf.eimExecutableArgs": ["gui", "--idf-features ide"],
   "C_Cpp.intelliSenseEngine": "disabled",
-  "workbench.preferredDarkColorTheme": "Vague",
   "markdown.preview.fontFamily": "Claude Sans SS01 SS02 Text",
   "markdown.preview.lineHeight": 1.5,
   "markdown.preview.fontSize": 20,
-  "clangd.path": "/home/harry/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+  "clangd.path": "/usr/bin/clangd",
   "clangd.arguments": [
     "--background-index",
-    "--query-driver=/home/harry/.espressif/tools/**/bin/*-elf-gcc,/home/harry/.espressif/tools/**/bin/*-elf-g++"
-  ]
+    "--query-driver=/home/harry/.espressif/tools/**/bin/*-elf-gcc,/home/harry/.espressif/tools/**/bin/*-elf-g++",
+  ],
+  "workbench.experimental.fontFamily": "Claude Sans SS01 SS02 Text",
+  "workbench.tabs.experimental.fontFamily": "Claude Sans SS01 SS02 Text",
+  "workbench.sideBar.experimental.fontFamily": "Claude Sans SS01 SS02 Text",
+  "workbench.activityBar.experimental.fontFamily": "Claude Sans SS01 SS02 Text",
+  "workbench.bottomPane.experimental.fontFamily": "Claude Sans SS01 SS02 Text",
+  "workbench.statusBar.experimental.fontFamily": "Claude Sans SS01 SS02 Text",
+  "chat.editor.fontFamily": "JetBrainsMono NF",
+  "editor.lineHeight": 1.4,
+  "workbench.preferredDarkColorTheme": "Dark Modern",
+  "window.customMenuBarAltFocus": false,
+  "terminal.integrated.initialHint": false,
+  "workbench.editor.empty.hint": "hidden",
 }
