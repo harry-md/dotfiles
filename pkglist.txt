@@ -10,6 +10,7 @@ amazon-fonts
 android-tools
 android-udev
 antigravity
+antigravity-cli
 appmenu-gtk-module
 arch-audit
 aria2
@@ -98,7 +99,6 @@ esp-idf
 etcher-bin
 ethtool
 evcxr_repl
-evince
 exfatprogs
 f2fs-tools
 fastfetch
@@ -275,7 +275,6 @@ obs-vaapi
 obsidian
 octopi
 odt2txt
-okular
 openai-codex
 openbsd-netcat
 opencl-mesa
@@ -368,7 +367,6 @@ rsync
 rtkit
 ruby
 ruff
-rustman-bin
 rustup
 s-nail
 satty
@@ -388,6 +386,7 @@ starship
 stb
 stow
 sudo-rs
+switchblade-bin
 swtpm
 syncthing
 sysfsutils

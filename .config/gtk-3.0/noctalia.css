@@ -7,9 +7,9 @@
 /* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
 @import url("noctalia-extensions.css");
 
-@define-color accent_color #cbbeff;
-@define-color accent_bg_color #cbbeff;
-@define-color accent_fg_color #341685;
+@define-color accent_color #efb0ff;
+@define-color accent_bg_color #efb0ff;
+@define-color accent_fg_color #54006e;
 
 @define-color destructive_bg_color #ffb4ab;
 @define-color destructive_fg_color #690005;
@@ -17,35 +17,35 @@
 @define-color error_bg_color #ffb4ab;
 @define-color error_fg_color #690005;
 
-@define-color window_bg_color #141219;
-@define-color window_fg_color #e6e0ea;
+@define-color window_bg_color #171119;
+@define-color window_fg_color #ecdfea;
 
-@define-color view_bg_color #141219;
-@define-color view_fg_color #e6e0ea;
+@define-color view_bg_color #171119;
+@define-color view_fg_color #ecdfea;
 
-@define-color headerbar_bg_color #201f25;
-@define-color headerbar_fg_color #e6e0ea;
+@define-color headerbar_bg_color #241d25;
+@define-color headerbar_fg_color #ecdfea;
 @define-color headerbar_backdrop_color @window_bg_color;
 
-@define-color popover_bg_color #201f25;
-@define-color popover_fg_color #e6e0ea;
+@define-color popover_bg_color #241d25;
+@define-color popover_fg_color #ecdfea;
 
-@define-color card_bg_color #201f25;
-@define-color card_fg_color #e6e0ea;
+@define-color card_bg_color #241d25;
+@define-color card_fg_color #ecdfea;
 
-@define-color dialog_bg_color #141219;
-@define-color dialog_fg_color #e6e0ea;
+@define-color dialog_bg_color #171119;
+@define-color dialog_fg_color #ecdfea;
 
-@define-color overview_bg_color #201f25;
-@define-color overview_fg_color #e6e0ea;
+@define-color overview_bg_color #241d25;
+@define-color overview_fg_color #ecdfea;
 
-@define-color sidebar_bg_color #201f25;
-@define-color sidebar_fg_color #e6e0ea;
+@define-color sidebar_bg_color #241d25;
+@define-color sidebar_fg_color #ecdfea;
 @define-color sidebar_backdrop_color @window_bg_color;
 @define-color sidebar_border_color @window_bg_color;
 
-@define-color secondary_sidebar_bg_color #141219;
-@define-color secondary_sidebar_fg_color #e6e0ea;
+@define-color secondary_sidebar_bg_color #171119;
+@define-color secondary_sidebar_fg_color #ecdfea;
 
 /* Focused selection states */
 @define-color theme_selected_bg_color @accent_bg_color;
