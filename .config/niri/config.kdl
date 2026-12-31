@@ -146,7 +146,7 @@ layout {
 }
 
 cursor {
-    xcursor-theme "Adwaita"
+    xcursor-theme "Yaru-Black"
     xcursor-size 24
 }
 

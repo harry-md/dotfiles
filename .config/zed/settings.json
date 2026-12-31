@@ -417,7 +417,17 @@
         }
       }
     },
-    "Melange Dark": {
+    "Vesper": {
+      "syntax": {
+        "comment": {
+          "font_style": "italic"
+        },
+        "type": {
+          "font_style": "italic"
+        }
+      }
+    },
+    "Vesper Modified": {
       "syntax": {
         "comment": {
           "font_style": "italic"

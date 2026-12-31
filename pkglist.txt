@@ -2,7 +2,6 @@
 accountsservice
 adw-gtk-theme
 adwaita-dark
-alacritty
 alsa-firmware
 alsa-plugins
 alsa-utils
@@ -47,7 +46,6 @@ cachyos-hooks
 cachyos-kernel-manager
 cachyos-keyring
 cachyos-mango-noctalia
-cachyos-micro-settings
 cachyos-mirrorlist
 cachyos-nord-kde-theme-git
 cachyos-packageinstaller
@@ -56,7 +54,6 @@ cachyos-rate-mirrors
 cachyos-settings
 cachyos-v3-mirrorlist
 cachyos-v4-mirrorlist
-cachyos-wallpapers
 catfish
 cava
 chafa
@@ -65,7 +62,6 @@ chatgpt-desktop
 chwd
 cliphist
 clipse
-cloc
 cobang
 consolas-font
 cowsay
@@ -96,7 +92,6 @@ efitools
 egl-wayland
 entr
 esp-idf
-etcher-bin
 ethtool
 evcxr_repl
 exfatprogs
@@ -110,7 +105,6 @@ fcitx5-unikey
 ffmpegthumbnailer
 ffmpegthumbs
 filelight
-foliate
 foot
 foot-terminfo
 fprintd
@@ -121,7 +115,6 @@ fwupd
 gdb
 geary
 ghostty
-ghostwriter
 git
 git-filter-repo
 github-cli
@@ -156,7 +149,6 @@ hwdetect
 hwinfo
 hyperfine
 hyprpicker
-ibus
 imv
 inetutils
 intel-gpu-tools
@@ -170,7 +162,6 @@ jetbrains-toolbox
 jfsutils
 k6-bin
 kate
-kcalc
 kde-gtk-config
 kdegraphics-thumbnailers
 kdeplasma-addons
@@ -214,7 +205,6 @@ lldb
 lnav
 localsend
 logrotate
-lorien-bin
 lsb-release
 lsscsi
 luametatex
@@ -234,17 +224,13 @@ meld
 mesa
 mesa-utils
 meson
-micro
 mkinitcpio
 modemmanager
 mpv
 mtools
 mysql-workbench
-nano
-nano-syntax-highlighting
 nautilus
 ncdu
-nemo
 neovim
 netcdf
 netctl
@@ -258,7 +244,6 @@ niri
 nirius
 noctalia
 noctalia-greeter
-noctalia-shell
 nodejs
 notcurses
 noto-color-emoji-fontconfig
@@ -305,7 +290,6 @@ plocate
 plymouth
 plymouth-kcm
 pngquant
-pnpm
 podlet
 podman
 podman-compose
@@ -335,8 +319,6 @@ qt5ct
 qt6-3d
 qt6-charts
 qt6-datavis3d
-qt6-doc
-qt6-examples
 qt6-graphs
 qt6-grpc
 qt6-httpserver
@@ -352,7 +334,6 @@ qt6-serialport
 qt6-wayland
 qt6-webview
 qt6ct
-rclone
 readest
 rebuild-detector
 reflector
@@ -397,16 +378,11 @@ telegram-desktop
 texinfo
 texlive-bin
 texlive-binextra
-texlive-fontsextra
 texlive-fontsrecommended
 texlive-latex
 texlive-latexextra
 texlive-luatex
 texlive-xetex
-thunar
-thunar-archive-plugin
-thunar-media-tags-plugin
-thunar-volman
 tinyxxd
 tlp
 tofi
@@ -464,7 +440,6 @@ wlr-randr
 wlsunset
 wofi
 wpa_supplicant
-wrk
 wtype
 xclip
 xdg-desktop-portal
@@ -492,9 +467,8 @@ yay
 yelp
 zam-plugins-lv2
 zathura
-zathura-pdf-poppler
+zathura-pdf-mupdf
 zed
 zip
-zlaunch-bin
 zoxide
 zsh
